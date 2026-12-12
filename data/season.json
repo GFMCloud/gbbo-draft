@@ -216,6 +216,21 @@
       "eliminated": [
         "gabe"
       ]
+    },
+    {
+      "week": 10,
+      "theme": "Final",
+      "technical_winner": "tom",
+      "technical_last": "moyin",
+      "star_baker": [],
+      "handshakes": [],
+      "eliminated": [],
+      "finalists": [
+        "moyin",
+        "tom",
+        "mo"
+      ],
+      "winner": "moyin"
     }
   ]
 }
